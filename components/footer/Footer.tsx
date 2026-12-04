@@ -110,6 +110,7 @@ export default function Footer() {
           {/* Bottom row */}
           <div className="flex flex-col sm:flex-row items-center justify-between gap-3 pt-6 text-[10px] text-on-surface-variant font-label">
             <p>© {year} Mohammad Sabbir Musfique. All rights reserved.</p>
+            <a href="/privacy" className="hover:text-on-surface transition-colors">Privacy Policy</a>
             <FooterQuote />
           </div>
 
